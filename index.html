@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>🐧❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-family: system-ui, Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color:white;
+      text-align:center;
+    }
+    .card{
+      background:#020617cc;
+      padding:30px 24px;
+      border-radius:20px;
+      width:90%;
+      max-width:420px;
+      box-shadow:0 20px 50px #00000066;
+    }
+    h1{
+      font-size:26px;
+      margin-bottom:20px;
+    }
+    .btns{
+      margin-top:25px;
+      display:flex;
+      justify-content:center;
+      gap:16px;
+      position:relative;
+    }
+    button{
+      border:none;
+      border-radius:999px;
+      padding:12px 20px;
+      font-size:16px;
+      cursor:pointer;
+    }
+    .yes{
+      background:#ef4444;
+      color:white;
+    }
+    .no{
+      background:#ffffff22;
+      color:white;
+      position:relative;
+    }
+    .msg{
+      margin-top:18px;
+      font-size:18px;
+    }
+    .firma{
+      margin-top:14px;
+      font-size:16px;
+      opacity:.9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>¿Quieres ser mi San Valentín, Yissel? 🐧❤️🐧</h1>
+
+    <div class="btns">
+      <button class="yes" onclick="si()">Sí 🐧❤️</button>
+      <button class="no" id="noBtn" onmouseover="mover()">No 🙈</button>
+    </div>
+
+    <div class="msg" id="msg"></div>
+
+    <div class="firma">
+      Atte: Ángel 🐧
+    </div>
+  </div>
+
+  <script>
+    function si(){
+      document.getElementById("msg").textContent =
+        "🥰 Sabía que dirías que sí 🐧❤️";
+    }
+
+    function mover(){
+      const btn = document.getElementById("noBtn");
+      const x = Math.floor(Math.random()*120) - 60;
+      const y = Math.floor(Math.random()*80) - 40;
+      btn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+  </script>
+
+</body>
+</html>
